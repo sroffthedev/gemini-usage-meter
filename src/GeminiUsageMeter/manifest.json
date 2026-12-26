@@ -5,7 +5,7 @@
   "name": "Usage Meter for Gemini",
   "version": "1.0.0",
   "description": "Track Gemini 5-hour and weekly quotas, reset timers, burn rate, and session telemetry on Macro Deck 3.",
-  "icon": "Assets/icon.png",
+  "icon": "Assets/icon.svg",
   "entrypoints": {
     "win-x64": {
       "executable": "runtimes/win-x64/GeminiUsageMeter.dll",
