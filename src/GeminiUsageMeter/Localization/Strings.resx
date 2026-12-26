@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Actions.RefreshQuota.Name" xml:space="preserve">
+    <value>Refresh Gemini quotas</value>
+  </data>
+  <data name="Actions.RefreshQuota.Description" xml:space="preserve">
+    <value>Queries Antigravity CLI immediately for the latest 5-hour and weekly Gemini quotas.</value>
+  </data>
+  <data name="Actions.ShowDetails.Name" xml:space="preserve">
+    <value>Show Gemini quota details</value>
+  </data>
+  <data name="Actions.ShowDetails.Description" xml:space="preserve">
+    <value>Opens a modal with 5-hour and weekly Gemini quotas, reset timers, and burn rate.</value>
+  </data>
+  <data name="Variables.FiveHourUsed" xml:space="preserve">
+    <value>Gemini 5h quota used (%)</value>
+  </data>
+  <data name="Variables.FiveHourRemaining" xml:space="preserve">
+    <value>Gemini 5h quota remaining (%)</value>
+  </data>
+  <data name="Variables.FiveHourResetMinutes" xml:space="preserve">
+    <value>Gemini 5h reset in (min)</value>
+  </data>
+  <data name="Variables.FiveHourResetText" xml:space="preserve">
+    <value>Gemini 5h reset countdown</value>
+  </data>
+  <data name="Variables.FiveHourBurnRate" xml:space="preserve">
+    <value>Gemini 5h burn rate (%/h)</value>
+  </data>
+  <data name="Variables.FiveHourRunway" xml:space="preserve">
+    <value>Gemini 5h estimated runway (h)</value>
+  </data>
+  <data name="Variables.WeeklyUsed" xml:space="preserve">
+    <value>Gemini weekly quota used (%)</value>
+  </data>
+  <data name="Variables.WeeklyRemaining" xml:space="preserve">
+    <value>Gemini weekly quota remaining (%)</value>
+  </data>
+  <data name="Variables.WeeklyResetMinutes" xml:space="preserve">
+    <value>Gemini weekly reset in (min)</value>
+  </data>
+  <data name="Variables.WeeklyResetText" xml:space="preserve">
+    <value>Gemini weekly reset countdown</value>
+  </data>
+  <data name="Variables.ThirdPartyFiveHourUsed" xml:space="preserve">
+    <value>Claude/GPT 5h quota used (%)</value>
+  </data>
+  <data name="Variables.ThirdPartyWeeklyUsed" xml:space="preserve">
+    <value>Claude/GPT weekly quota used (%)</value>
+  </data>
+  <data name="Variables.LocalSessions" xml:space="preserve">
+    <value>Local Antigravity sessions</value>
+  </data>
+  <data name="Variables.Connected" xml:space="preserve">
+    <value>Gemini quota connected</value>
+  </data>
+  <data name="Variables.Status" xml:space="preserve">
+    <value>Gemini quota status</value>
+  </data>
+  <data name="Events.QuotaRefreshed.Name" xml:space="preserve">
+    <value>Gemini quota refreshed</value>
+  </data>
+  <data name="Events.QuotaRefreshed.Description" xml:space="preserve">
+    <value>Fires after a successful Gemini quota read.</value>
+  </data>
+  <data name="Events.ThresholdReached.Name" xml:space="preserve">
+    <value>Gemini quota threshold reached</value>
+  </data>
+  <data name="Events.ThresholdReached.Description" xml:space="preserve">
+    <value>Fires when 5-hour or weekly Gemini quota usage reaches the alert threshold.</value>
+  </data>
+  <data name="Events.ThresholdReached.BucketLabel" xml:space="preserve">
+    <value>Quota bucket</value>
+  </data>
+  <data name="Events.ThresholdReached.UsedLabel" xml:space="preserve">
+    <value>Used (%)</value>
+  </data>
+  <data name="Events.ThresholdReached.ThresholdLabel" xml:space="preserve">
+    <value>Threshold (%)</value>
+  </data>
+  <data name="Issues.CliMissingTitle" xml:space="preserve">
+    <value>Antigravity CLI (agy) not found</value>
+  </data>
+  <data name="Issues.CliMissingDescription" xml:space="preserve">
+    <value>Install Antigravity CLI so agy is in PATH or ~/.gemini/bin, then click Retry.</value>
+  </data>
+  <data name="Issues.NotAuthenticatedTitle" xml:space="preserve">
+    <value>Antigravity CLI not signed in</value>
+  </data>
+  <data name="Issues.NotAuthenticatedDescription" xml:space="preserve">
+    <value>Run 'agy login' in a terminal to sign in to your Google account, then click Retry.</value>
+  </data>
+  <data name="Issues.RetryAction" xml:space="preserve">
+    <value>Retry</value>
+  </data>
+  <data name="Issues.UnknownIssue" xml:space="preserve">
+    <value>Unknown issue.</value>
+  </data>
+  <data name="Errors.CliNotFound" xml:space="preserve">
+    <value>Antigravity CLI (agy) was not found.</value>
+  </data>
+  <data name="Errors.NotAuthenticated" xml:space="preserve">
+    <value>Antigravity CLI is not signed in. Run 'agy login'.</value>
+  </data>
+  <data name="Errors.RefreshFailed" xml:space="preserve">
+    <value>Failed to refresh Gemini quotas from Antigravity CLI.</value>
+  </data>
+  <data name="Errors.ModalUnavailable" xml:space="preserve">
+    <value>Could not open the quota details modal on this client.</value>
+  </data>
+  <data name="Widget.DescriptorName" xml:space="preserve">
+    <value>Gemini Quota</value>
+  </data>
+  <data name="Widget.DescriptorDescription" xml:space="preserve">
+    <value>Displays 5-hour and weekly Gemini quota usage, reset countdowns, and burn rate.</value>
+  </data>
+  <data name="Widget.DefaultTitle" xml:space="preserve">
+    <value>Gemini</value>
+  </data>
+  <data name="Widget.ShortFiveHour" xml:space="preserve">
+    <value>5h</value>
+  </data>
+  <data name="Widget.ShortWeekly" xml:space="preserve">
+    <value>7d</value>
+  </data>
+  <data name="Widget.FiveHourTitle" xml:space="preserve">
+    <value>5-hour</value>
+  </data>
+  <data name="Widget.WeeklyTitle" xml:space="preserve">
+    <value>Weekly</value>
+  </data>
+  <data name="Widget.ThirdPartyFiveHour" xml:space="preserve">
+    <value>Claude</value>
+  </data>
+  <data name="Widget.ThirdPartyWeekly" xml:space="preserve">
+    <value>Claude 7d</value>
+  </data>
+  <data name="WidgetConfig.DisplayMode.Label" xml:space="preserve">
+    <value>Percentage mode</value>
+  </data>
+  <data name="WidgetConfig.DisplayMode.Used" xml:space="preserve">
+    <value>Used %</value>
+  </data>
+  <data name="WidgetConfig.DisplayMode.Remaining" xml:space="preserve">
+    <value>Remaining %</value>
+  </data>
+  <data name="WidgetConfig.FocusBucket.Label" xml:space="preserve">
+    <value>Quotas to display</value>
+  </data>
+  <data name="WidgetConfig.FocusBucket.Both" xml:space="preserve">
+    <value>Both</value>
+  </data>
+  <data name="WidgetConfig.FocusBucket.FiveHour" xml:space="preserve">
+    <value>5h</value>
+  </data>
+  <data name="WidgetConfig.FocusBucket.Weekly" xml:space="preserve">
+    <value>Weekly</value>
+  </data>
+  <data name="WidgetConfig.VisualStyle.Label" xml:space="preserve">
+    <value>Visual style</value>
+  </data>
+  <data name="WidgetConfig.VisualStyle.Bars" xml:space="preserve">
+    <value>Bars</value>
+  </data>
+  <data name="WidgetConfig.VisualStyle.Rings" xml:space="preserve">
+    <value>Rings</value>
+  </data>
+  <data name="WidgetConfig.ShowResetTimers.Label" xml:space="preserve">
+    <value>Show reset countdowns</value>
+  </data>
+  <data name="WidgetConfig.ShowThirdParty.Label" xml:space="preserve">
+    <value>Show Claude/GPT quotas on large tiles</value>
+  </data>
+  <data name="WidgetConfig.Thresholds.Label" xml:space="preserve">
+    <value>Usage color thresholds</value>
+  </data>
+  <data name="Dialog.Title" xml:space="preserve">
+    <value>Gemini Quota Details</value>
+  </data>
+  <data name="Dialog.RefreshButton" xml:space="preserve">
+    <value>Refresh now</value>
+  </data>
+</root>

@@ -1,0 +1,54 @@
+{
+  "$schema": "https://schemas.macro-deck.app/plugin-manifest-v1.schema.json",
+  "manifestVersion": 1,
+  "id": "com.sroff.gemini-usage-meter",
+  "name": "Usage Meter for Gemini",
+  "version": "1.0.0",
+  "description": "Track Gemini 5-hour and weekly quotas, reset timers, burn rate, and session telemetry on Macro Deck 3.",
+  "icon": "Assets/icon.svg",
+  "entrypoints": {
+    "win-x64": {
+      "executable": "runtimes/win-x64/GeminiUsageMeter.dll",
+      "runtime": {
+        "kind": "FrameworkDependent",
+        "dotnetVersion": "10.0"
+      }
+    },
+    "osx-arm64": {
+      "executable": "runtimes/osx-arm64/GeminiUsageMeter.dll",
+      "runtime": {
+        "kind": "FrameworkDependent",
+        "dotnetVersion": "10.0"
+      }
+    },
+    "linux-x64": {
+      "executable": "runtimes/linux-x64/GeminiUsageMeter.dll",
+      "runtime": {
+        "kind": "FrameworkDependent",
+        "dotnetVersion": "10.0"
+      }
+    }
+  },
+  "publisher": {
+    "name": "sroff"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/sroffthedev/gemini-usage-meter",
+  "compatibility": {
+    "macroDeck": ">=3.1.2"
+  },
+  "permissions": [
+    "host:variables",
+    "host:widget-types",
+    "host:action-interactions",
+    "events:publish",
+    "process:spawn",
+    "fs:user-files"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": true,
+    "services": []
+  }
+}
