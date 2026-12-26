@@ -210,7 +210,7 @@ public sealed class PluginIntegrationTests
 				Attributes = new Dictionary<string, JsonElement>
 				{
 					[UiWidgetSurfaceAttributes.WidgetType] = JsonSerializer.SerializeToElement(PluginIntegration.WidgetLocalId),
-					[UiWidgetSurfaceAttributes.Data] = JsonDocument.Parse(Widgets.GeminiWidgetOptions.DefaultDataJson).RootElement.Clone()
+					[UiWidgetSurfaceAttributes.Data] = JsonElement.Parse(Widgets.GeminiWidgetOptions.DefaultDataJson)
 				}
 			}
 		}, CancellationToken.None);
@@ -230,7 +230,7 @@ public sealed class PluginIntegrationTests
 				{
 					[UiConfigSurfaceAttributes.EntryPoint] = JsonSerializer.SerializeToElement(UiConfigEntryPoints.WidgetConfig),
 					[UiConfigSurfaceAttributes.WidgetType] = JsonSerializer.SerializeToElement(PluginIntegration.WidgetLocalId),
-					[UiConfigSurfaceAttributes.WidgetData] = JsonDocument.Parse(Widgets.GeminiWidgetOptions.DefaultDataJson).RootElement.Clone()
+					[UiConfigSurfaceAttributes.WidgetData] = JsonElement.Parse(Widgets.GeminiWidgetOptions.DefaultDataJson)
 				}
 			}
 		}, CancellationToken.None);

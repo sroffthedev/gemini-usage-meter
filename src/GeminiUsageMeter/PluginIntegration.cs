@@ -261,7 +261,7 @@ public sealed class PluginIntegration :
 		{
 			var data = attributes.TryGetValue(UiConfigSurfaceAttributes.WidgetData, out var dataEl)
 				? dataEl
-				: JsonDocument.Parse(GeminiWidgetOptions.DefaultDataJson).RootElement.Clone();
+				: JsonElement.Parse(GeminiWidgetOptions.DefaultDataJson);
 			var root = GeminiUsageWidgetConfigView.Build(data, includeEditor: true);
 			return Task.FromResult<IUiSession?>(new ViewSession(new UiView(surface, root)));
 		}

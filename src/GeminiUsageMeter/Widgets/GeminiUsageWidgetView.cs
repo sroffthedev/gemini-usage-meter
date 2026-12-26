@@ -25,7 +25,7 @@ internal static class GeminiUsageWidgetView
 	{
 		var data = surface.Attributes.TryGetValue(UiWidgetSurfaceAttributes.Data, out var rawData)
 			? rawData
-			: JsonDocument.Parse(GeminiWidgetOptions.DefaultDataJson).RootElement.Clone();
+			: JsonElement.Parse(GeminiWidgetOptions.DefaultDataJson);
 		var options = GeminiWidgetOptions.Read(data);
 		var appearance = UiWidgetAppearance.Read(data);
 		var safeArea = UiWidgetSafeArea.For(surface);
