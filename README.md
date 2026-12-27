@@ -1,11 +1,6 @@
 # Usage Meter for Gemini (Macro Deck 3)
 
-<a href="https://macro-deck.app/store/com.sroff.gemini-usage-meter">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://assets.macro-deck.app/branding/Open%20in%20the%20Macro%20Deck%20Store%20Badge%20Dark.png">
-    <img alt="Open in the Macro Deck Store" src="https://assets.macro-deck.app/branding/Open%20in%20the%20Macro%20Deck%20Store%20Badge%20Light.png" height="56">
-  </picture>
-</a>
+<a href="https://macro-deck.app/store/com.sroff.gemini-usage-meter"><img alt="Open in the Macro Deck Store" src="https://assets.macro-deck.app/branding/Open%20in%20the%20Macro%20Deck%20Store%20Badge%20Dark.png" height="56"></a>
 
 Out-of-process Macro Deck 3 plugin that tracks your Gemini **5-hour** and **weekly** usage quotas via the local Antigravity CLI (`agy usage --json`), along with reset countdowns, burn rate, estimated runway, Claude/GPT 3rd-party quotas, and local session count.
 
